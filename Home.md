@@ -4,6 +4,7 @@ Action | Shortcut Keys | Alternative/Notes
 ---|---|---
 highlight location bar | `⌘` `l` | `⌘` `k`
 new tab | `⌘` `t` 
+new private tab | `⌘` `⇧` `p` 
 move to the tab n tabs to the right | `⌘` n | e.g. `⌘` `2`
 move to the tab n tabs to the left | `⌘` `⇧` n | e.g. `⌘` `⇧` `2`
 reload  | `⌘` `r` | reloads all tabs
