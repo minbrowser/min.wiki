@@ -10,10 +10,10 @@ forward | `⌘` `→` | swipe left
 new tab | `⌘` `t` 
 new private tab | `⌘` `⇧` `p` 
 reload  tab | `⌘` `r` | quickly press twice in succession: reloads all tabs
-view next tab to the right | `ctl` `tab` 
-view next tab to the left | `ctl` `⇧` `tab`
-view tab n tabs to the right | `⌘` n | e.g. `⌘` `2`
-view tab n tabs to the left | `⌘` `⇧` n | e.g. `⌘` `⇧` `2`
+view next tab (right) | `ctl` `tab` 
+view next tab (left) | `ctl` `⇧` `tab`
+view n<sup>th</sup> tab to right | `⌘` n | e.g. `⌘` `2`
+view n<sup>th</sup> tab to left | `⌘` `⇧` n | e.g. `⌘` `⇧` `2`
 open in new tab | `⇧` click
 open in background tab | `⌘` click
 close tab | `⌘` `w` | swipe up on tab heading
