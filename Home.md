@@ -4,7 +4,7 @@ Action | Shortcut Keys | Alternative/Notes
 ---|---|---
 **Navigation** |
 highlight location bar | `⌘` `l` | `⌘` `k`
-autofill "www." and ".com" | `⌘` `enter` 
+autofill "www." & ".com" | `⌘` `enter` 
 back | `⌘` `←` | swipe right
 forward | `⌘` `→` | swipe left
 **Tabs** |
