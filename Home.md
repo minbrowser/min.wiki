@@ -15,8 +15,8 @@ view next tab (right) | `ctl` `tab`
 view next tab (left) | `ctl` `⇧` `tab`
 view n<sup>th</sup> tab to right | `⌘` n | e.g. `⌘` `2`
 view n<sup>th</sup> tab to left | `⌘` `⇧` n | e.g. `⌘` `⇧` `2`
-open in new tab (and switch focus) | `⇧` click
-open in new tab (in background) | `⌘` click
+open in new tab (in focus) | `⇧` click
+open in new tab (background) | `⌘` click
 close tab | `⌘` `w` | swipe up on tab heading
 new window | `⌘` `n` | closes all other tabs
 **Tasks** |
