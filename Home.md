@@ -1,4 +1,4 @@
-## Commands
+## Keyboard Shortcuts
 
 Action | Shortcut Keys | Alternative/Notes
 ---|---|---
@@ -26,3 +26,16 @@ open tasks overlay | `⌘` `⇧` `e` | swipe down on tab heading
 bookmark | `⌘` `d` 
 search in page | `⌘` `f` 
 zoom in/out | `⌘` scroll
+
+## Browser Actions
+
+Action | Description | Examples
+--- | --- | ---
+`!settings`| Open the settings page | 
+`!back` | Navigate backwards | 
+`!forward` | Navigate forwards | 
+`!screenshot` | Take a screenshot of the current tab | 
+`!clearhistory` | Delete all history (excluding bookmarks) | 
+`!task` | Switch to a task | `!task 1`, `!task shopping` | 
+`!newtask` | Create a new task | `!newtask shopping` | 
+`!movetotask` | Move the current tab to a task | `!movetotask 1`
