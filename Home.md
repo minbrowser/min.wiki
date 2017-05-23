@@ -11,12 +11,12 @@ forward | `⌘` `→` | swipe left
 new tab | `⌘` `t` 
 new private tab | `⌘` `⇧` `p` 
 reload  tab | `⌘` `r` | quickly press twice in succession: reloads all tabs
-view next tab (right) | `ctl` `tab` 
-view next tab (left) | `ctl` `⇧` `tab`
+view next tab (right) | `ctl` `tab` | `ctrl` `⇧` `PgDn`
+view next tab (left) | `ctl` `⇧` `tab` | `ctrl` `⇧` `PgUp`
 view n<sup>th</sup> tab to right | `⌘` n | e.g. `⌘` `2`
 view n<sup>th</sup> tab to left | `⌘` `⇧` n | e.g. `⌘` `⇧` `2`
 open in new tab (in focus) | `⇧` click
-open in new tab (background) | `⌘` click
+open in new tab (background) | `⌘` click | middle click
 close tab | `⌘` `w` | swipe up on tab heading
 new window | `⌘` `n` | closes all other tabs
 **Tasks** |
