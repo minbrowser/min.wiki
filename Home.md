@@ -19,6 +19,7 @@ open in new tab (in focus) | `⇧` click
 open in new tab (background) | `⌘` click | middle click
 close tab | `⌘` `w` | swipe up on tab heading
 new window | `⌘` `n` | closes all other tabs
+restore previously closed tab | `⌘` `⇧` `t`
 **Tasks** |
 new task| `⌘` `⇧` `n` | 
 open tasks overlay | `⌘` `⇧` `e` | swipe down on tab heading
@@ -39,3 +40,4 @@ Action | Description | Examples
 `!task` | Switch to a task | `!task 1`, `!task shopping` | 
 `!newtask` | Create a new task | `!newtask shopping` | 
 `!movetotask` | Move the current tab to a task | `!movetotask 1`
+`!bookmarks` | View or search bookmarks | `!bookmarks recipes`
