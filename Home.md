@@ -41,3 +41,4 @@ Action | Description | Examples
 `!newtask` | Create a new task | `!newtask shopping` | 
 `!movetotask` | Move the current tab to a task | `!movetotask 1`
 `!bookmarks` | View or search bookmarks | `!bookmarks recipes`
+`!readinglist` | View the contents of the reading list | 
