@@ -1,32 +1,36 @@
 ## Keyboard Shortcuts
 
+```mod``` is the ⌘ key on Mac, or the Ctrl key on Linux and Windows.
+
+Many of these shortcuts can be modified from the Min preferences.
+
 Action | Shortcut Keys | Alternative/Notes
 ---|---|---
 **Navigation** |
-highlight location bar | `⌘` `l` | `⌘` `k`
-autofill "www." & ".com" | `⌘` `enter` 
-back | `⌘` `←` | swipe right
-forward | `⌘` `→` | swipe left
+highlight location bar | `mod` `l` | `mod` `k`
+autofill "www." & ".com" | `mod` `enter` 
+back | `mod` `←` | swipe right
+forward | `mod` `→` | swipe left
 **Tabs** |
-new tab | `⌘` `t` 
-new private tab | `⌘` `⇧` `p` 
-reload  tab | `⌘` `r` | quickly press twice in succession: reloads all tabs
+new tab | `mod` `t` 
+new private tab | `mod` `⇧` `p` 
+reload  tab | `mod` `r` | quickly press twice in succession: reloads all tabs
 view next tab (right) | `ctl` `tab` | `ctrl` `⇧` `PgDn`
 view next tab (left) | `ctl` `⇧` `tab` | `ctrl` `⇧` `PgUp`
-view n<sup>th</sup> tab to right | `⌘` n | e.g. `⌘` `2`
-view n<sup>th</sup> tab to left | `⌘` `⇧` n | e.g. `⌘` `⇧` `2`
+view n<sup>th</sup> tab to right | `mod` n | e.g. `mod` `2`
+view n<sup>th</sup> tab to left | `mod` `⇧` n | e.g. `mod` `⇧` `2`
 open in new tab (in focus) | `⇧` click
-open in new tab (background) | `⌘` click | middle click
-close tab | `⌘` `w` | swipe up on tab heading
-new window | `⌘` `n` | closes all other tabs
-restore previously closed tab | `⌘` `⇧` `t`
+open in new tab (background) | `mod` click | middle click
+close tab | `mod` `w` | swipe up on tab heading
+new window | `mod` `n` | closes all other tabs
+restore previously closed tab | `mod` `⇧` `t`
 **Tasks** |
-new task| `⌘` `⇧` `n` | 
-open tasks overlay | `⌘` `⇧` `e` | swipe down on tab heading
+new task| `mod` `⇧` `n` | 
+open tasks overlay | `mod` `⇧` `e` | swipe down on tab heading
 **Other** |
-bookmark | `⌘` `d` 
-search in page | `⌘` `f` 
-zoom in/out | `⌘` scroll
+bookmark | `mod` `d` 
+search in page | `mod` `f` 
+zoom in/out | `mod` scroll
 
 ## Browser Actions
 
