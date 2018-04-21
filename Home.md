@@ -1,3 +1,43 @@
+Welcome to Min! This document explains the basics of how to use Min, and some of the features available. If you have questions, feel free to <a href="https://github.com/minbrowser/min/issues/new">open an issue</a>. If you're interested in contributing to Min, see these instructions for <a href="https://github.com/minbrowser/min#developing">building Min</a> or <a href="https://github.com/minbrowser/min#contributing-translations">contributing translations</a>.
+
+## The Tab Bar
+
+In Min, the tabs and the search bar are combined into one row to save space. To open the search bar, click on the current tab.
+
+![](https://user-images.githubusercontent.com/10314059/39079314-59f88b52-44dd-11e8-8be6-60b2f29c38bf.gif)
+
+To close the tab, hover over the tab and click on the ![](https://user-images.githubusercontent.com/10314059/39079344-ee1d2e46-44dd-11e8-9604-36b344a2bbf9.png) icon. If you have a trackpad, you can also close the tab by hovering over it and swiping up.
+
+## Search
+
+The searchbar shows information from a few different sources:
+
+* Your history and bookmarks.
+  * This includes not only the title and URL of these pages, but also the text content of the page.
+* Other tabs you currently have open.
+* Search terms that are generated based on the page you are viewing.
+  * These are generated entirely on your computer - we don't collect any of your browing data to do this.
+* Websites that are included in your [hosts file](https://en.wikipedia.org/wiki/Hosts_(file)).
+
+If you set DuckDuckGo as your search engine, you'll also see search suggestions and information from the [DuckDuckGo API](https://api.duckduckgo.com/api), such as summaries of Wikipedia articles.
+
+### !bangs
+
+If you use DuckDuckGo, the searchbar will also autocomplete [!bangs](https://duckduckgo.com/bang), which let you quickly search on various websites. Additionally, Min includes another set of shortcuts that let you quickly access things within the browser. You can see these in the list below; they'll always work regardless of what search engine you choose.
+
+Action | Description | Examples
+--- | --- | ---
+`!settings`| Open the settings page | 
+`!back` | Navigate backwards | 
+`!forward` | Navigate forwards | 
+`!screenshot` | Take a screenshot of the current tab | 
+`!clearhistory` | Delete all history (excluding bookmarks) | 
+`!task` | Switch to a task | `!task 1`, `!task shopping` | 
+`!newtask` | Create a new task | `!newtask shopping` | 
+`!movetotask` | Move the current tab to a task | `!movetotask 1`
+`!bookmarks` | View or search bookmarks | `!bookmarks recipes`
+`!readinglist` | View the contents of the reading list | 
+
 ## Keyboard Shortcuts
 
 ```mod``` is the ⌘ key on Mac, or the Ctrl key on Linux and Windows.
@@ -31,18 +71,3 @@ open tasks overlay | `mod` `⇧` `e` | swipe down on tab heading
 bookmark | `mod` `d` 
 search in page | `mod` `f` 
 zoom in/out | `mod` scroll
-
-## Browser Actions
-
-Action | Description | Examples
---- | --- | ---
-`!settings`| Open the settings page | 
-`!back` | Navigate backwards | 
-`!forward` | Navigate forwards | 
-`!screenshot` | Take a screenshot of the current tab | 
-`!clearhistory` | Delete all history (excluding bookmarks) | 
-`!task` | Switch to a task | `!task 1`, `!task shopping` | 
-`!newtask` | Create a new task | `!newtask shopping` | 
-`!movetotask` | Move the current tab to a task | `!movetotask 1`
-`!bookmarks` | View or search bookmarks | `!bookmarks recipes`
-`!readinglist` | View the contents of the reading list | 
