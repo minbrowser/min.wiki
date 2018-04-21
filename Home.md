@@ -8,6 +8,10 @@ In Min, the tabs and the search bar are combined into one row to save space. To 
 
 To close the tab, hover over the tab and click on the ![](https://user-images.githubusercontent.com/10314059/39079344-ee1d2e46-44dd-11e8-9604-36b344a2bbf9.png) icon. If you have a trackpad, you can also close the tab by hovering over it and swiping up.
 
+### Private tabs
+
+To create a private tab, open the application menu, and choose "File > New Private Tab". In private tabs, your history won't be saved, and each private tab creates a new session, separate from your regular tabs and all of your other private tabs.
+
 ## Search
 
 The searchbar shows information from a few different sources:
@@ -37,6 +41,20 @@ Action | Description | Examples
 `!movetotask` | Move the current tab to a task | `!movetotask 1`
 `!bookmarks` | View or search bookmarks | `!bookmarks recipes`
 `!readinglist` | View the contents of the reading list | 
+
+## Tasks
+
+The tasks feature lets you split your tabs into sets, similar to the Tab Groups feature from Firefox. To open the Tasks Overlay, click on the menu icon in the upper-right corner of the browser. From there, you can drag-and-drop to rearrange tabs or tasks, or create a new task from the bottom of the list.
+
+## Focus Mode
+
+Focus mode helps keep you from getting distracted by disabling the ability to open new tabs. To turn on Focus Mode, open the application menu, and go to "View > Focus Mode". To leave focus mode, select the menu item a second time.
+
+## Other settings
+
+**content blocking** blocks trackers and ads using the rules from [EasyList and EasyPrivacy](https://easylist.to/). There are also options to block script files and images.
+
+**Dark mode** makes the browser use a dark color scheme. If you enable this option, dark mode will be enabled at all times; otherwise, Min will automatically switch to dark mode between 10 PM and 6 AM.
 
 ## Keyboard Shortcuts
 
