@@ -41,6 +41,7 @@ Action | Description | Examples
 `!movetotask` | Move the current tab to a task | `!movetotask 1`
 `!bookmarks` | View or search bookmarks | `!bookmarks recipes`
 `!readinglist` | View the contents of the reading list | 
+`!history` | View a list of the pages you have visited recently |
 
 ## Tasks
 
