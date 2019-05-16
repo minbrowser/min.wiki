@@ -38,6 +38,7 @@ Action | Description | Examples
 `!clearhistory` | Delete all history (excluding bookmarks) | 
 `!task` | Switch to a task | `!task 1`, `!task shopping` | 
 `!newtask` | Create a new task | `!newtask shopping` | 
+`!closetask` | Closes a task | `!closetask shopping` | 
 `!movetotask` | Move the current tab to a task | `!movetotask 1`
 `!bookmarks` | View or search bookmarks | `!bookmarks recipes`
 `!readinglist` | View the contents of the reading list | 
