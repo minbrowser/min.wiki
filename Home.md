@@ -39,6 +39,7 @@ Action | Description | Examples
 `!task` | Switch to a task | `!task 1`, `!task shopping` | 
 `!newtask` | Create a new task | `!newtask shopping` | 
 `!closetask` | Closes a task | `!closetask shopping` | 
+`!nametask` | Renames the current task |
 `!movetotask` | Move the current tab to a task | `!movetotask 1`
 `!bookmarks` | View or search bookmarks | `!bookmarks recipes`
 `!readinglist` | View the contents of the reading list | 
@@ -87,6 +88,8 @@ restore previously closed tab | `mod` `⇧` `t`
 **Tasks** |
 new task| `mod` `⇧` `n` | 
 open tasks overlay | `mod` `⇧` `e` | swipe down on tab heading
+select a tab from the overlay | `tab` |
+switch to n<sup>th</sup> task | `mod` `⇧` `alt` n
 **Other** |
 bookmark | `mod` `d` 
 search in page | `mod` `f` 
