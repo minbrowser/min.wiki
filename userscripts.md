@@ -17,4 +17,8 @@ if (window.location.hostname === "example.com" || window.location.hostname === "
 }
 ```
 
-If you have an example of a script that you've found useful, please upload it to [GitHub Gist](https://gist.github.com/), and place a link to it at the bottom of this page!
+## Examples
+
+* Automatically refresh a webpage: https://github.com/h0ek/Min-WebBrowser-Autorefresh
+
+If you have an example of a script that you've found useful, please upload it to [GitHub Gist](https://gist.github.com/), and add it here!
