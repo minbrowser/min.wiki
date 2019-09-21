@@ -20,5 +20,6 @@ if (window.location.hostname === "example.com" || window.location.hostname === "
 ## Examples
 
 * Automatically refresh a webpage: https://github.com/h0ek/Min-WebBrowser-Autorefresh
+* Display any website using a dark theme: https://github.com/PalmerAL/min-dark-mode-userscript
 
 If you have an example of a script that you've found useful, please upload it to [GitHub Gist](https://gist.github.com/), and add it here!
