@@ -45,6 +45,36 @@ Action | Description | Examples
 `!readinglist` | View the contents of the reading list | 
 `!history` | View a list of the pages you have visited recently |
 
+## Bookmarks
+
+To access your bookmarks, go to view > bookmarks on macOS or Linux, or click the menu button and choose "bookmarks" on Windows. Hovering over a bookmark will reveal a pencil icon, which you can click on to edit the bookmark.
+
+![](https://user-images.githubusercontent.com/10314059/71755573-cecca180-2e50-11ea-983a-5ae7a4fff490.png)
+
+Min uses tags to organize bookmarks instead of folders. Once you start adding tags to bookmarks, you'll see a bar at the top of the bookmarks list that lets you click on tags to filter by them. (You can also search for tags that aren't shown by typing # followed by the tag).
+
+![](https://user-images.githubusercontent.com/10314059/71755648-2b2fc100-2e51-11ea-9322-28c0cedda8b6.png)
+
+Once you select a tag, the bar will show other tags that are frequently used in combination with it, allowing you to quickly find a bookmark matching a given set of tags.
+
+![](https://user-images.githubusercontent.com/10314059/71755671-531f2480-2e51-11ea-9075-8f5f00910b65.png)
+
+### Importing bookmarks
+
+To import your bookmarks, you'll first need to export them from your current browser as an HTML file. In Firefox, open the library, and choose bookmarks > show all bookmarks. Then click on the button with two up-and-down arrows, and choose "export bookmarks to HTML".
+
+<img src="https://user-images.githubusercontent.com/10314059/71756036-24a24900-2e53-11ea-8467-5d9d3c6cf155.png" width="800"/>
+
+For Chrome, open the menu, and select bookmarks > bookmark manager. Then click on the menu button in the upper-right corner, and choose "export bookmarks".
+
+<img src="https://user-images.githubusercontent.com/10314059/71756072-53202400-2e53-11ea-9f68-5961e97bf7ac.png" width="800"/>
+
+For Safari, you can export your bookmarks by going to file > "export bookmarks".
+
+<img src="https://user-images.githubusercontent.com/10314059/71756110-85318600-2e53-11ea-8182-14bcc112fa12.png" width="300"/>
+
+Once you have a bookmarks file, open the searchbar in Min, type `!importbookmarks` and press enter, and select the file you just created. Your bookmarks should appear in the bookmarks list within a few seconds.
+
 ## Tasks
 
 The tasks feature lets you split your tabs into sets, similar to the Tab Groups feature from Firefox. To open the Tasks Overlay, click on the menu icon in the upper-right corner of the browser. From there, you can drag-and-drop to rearrange tabs or tasks, or create a new task from the bottom of the list.
