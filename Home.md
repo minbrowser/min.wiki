@@ -44,6 +44,7 @@ Action | Description | Examples
 `!bookmarks` | View or search bookmarks | `!bookmarks recipes`
 `!importbookmarks` | Import bookmarks from HTML file |
 `!exportbookmarks` | Export bookmarks to HTML file |
+`!addbookmark` | Bookmark the current page (optionally with tags) | `!addbookmark tag1 tag2`
 `!readinglist` | View the contents of the reading list | 
 `!history` | View a list of the pages you have visited recently |
 
