@@ -16,7 +16,7 @@ if (window.location.hostname === "example.com" || window.location.hostname === "
   //place your script here
 }
 ```
-
+Finally, you must check "Enable user scripts" under "Additional Settings" in Min's Preferences.
 ## Examples
 
 * Automatically refresh a webpage: https://github.com/h0ek/Min-WebBrowser-Autorefresh
