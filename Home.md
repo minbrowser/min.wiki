@@ -84,6 +84,17 @@ Once you have a bookmarks file, open the searchbar in Min, type `!importbookmark
 
 The tasks feature lets you split your tabs into sets, similar to the Tab Groups feature from Firefox. To open the Tasks Overlay, click on the menu icon in the upper-right corner of the browser. From there, you can drag-and-drop to rearrange tabs or tasks, or create a new task from the bottom of the list.
 
+## Password Management
+
+Min integrates with password managers (currently Bitwarden and 1Password) to support autofilling credentials from within the browser. To connect a password manager, go to Preferences and select the password manager you want. You'll then be prompted to download a CLI tool for that manager, which you'll need to install. Once you've finished setting up the manager, you'll see a lock icon inside username or password fields, which you can click on to fill credentials for that site.
+
+If you're using Bitwarden on Linux ARM, the provided download link won't work; instead, you'll need to install the CLI using NPM:
+
+```
+npm i -g @bitwarden/cli
+```
+and then restart the browser.
+
 ## Focus Mode
 
 Focus mode helps keep you from getting distracted by disabling the ability to open new tabs. To turn on Focus Mode, open the application menu, and go to "View > Focus Mode". To leave focus mode, select the menu item a second time.
