@@ -19,6 +19,7 @@ if (window.location.hostname === "example.com" || window.location.hostname === "
 Finally, you must check "Enable user scripts" under "Additional Settings" in Min's Preferences.
 ## Examples
 
+* Add vim-style keybindings: https://github.com/PalmerAL/min-vim-mode
 * Automatically refresh a webpage: https://github.com/h0ek/Min-WebBrowser-Autorefresh
 * Display any website using a dark theme: https://github.com/PalmerAL/min-dark-mode-userscript
 * Show a tooltip when hovering over a link: https://github.com/PalmerAL/min-link-tooltip-userscript
