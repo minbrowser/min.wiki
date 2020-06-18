@@ -1,4 +1,4 @@
-User scripts allow you to create snippets of Javascript that will run whenever a page is loaded, allowing you to modify the behavior of the page.
+User scripts allow you to modify webpages and add features to Min by creating snippets of JavaScript that will run after a page loads or that can be run on command.
 
 To create a userscript, first find the folder where your browsing data is stored. Depending on your operating system, it will be located in one of the following locations:
 
@@ -6,17 +6,23 @@ To create a userscript, first find the folder where your browsing data is stored
 * `\users\username\appdata\roaming\min` on Windows
 * `/home/username/.config/min` on Linux.
 
-Once you've opened that folder, create a new folder named `userscripts`.
+Once you've opened that folder, create a new folder named `userscripts` within it, and create a new file (called whatever you'd like) for your script. At the top of your file, you'll need to add a header specifying when and where your script should run. The basic header template looks like this:
 
-Inside that folder, you can add your scripts. In order to create a script that will run on a specific website, use the website as the file name. For example, to create a script that will only run on GitHub, you would create a file named `github.com.js`. You can also create a `global.js` file, which will run on every website.
+```
+// ==UserScript==
+// @name Example Script
+// @match *
+// @exclude example.com
+// @run-at document-start
+// ==/UserScript==
+```
 
-In order to run a script on multiple websites, add it to your `global.js` file, and use the `window.location` property to decide whether or not to run the script. For example:
-```
-if (window.location.hostname === "example.com" || window.location.hostname === "example2.com") {
-  //place your script here
-}
-```
-Finally, you must check "Enable user scripts" under "Additional Settings" in Min's Preferences.
+You can include as many `match` or `exclude` rules as you want, and your script will run on every page that matches and isn't excluded. These rules also support wildcards, such as `*.google.com`.
+
+If you want to choose when to run your script instead, you can specify `@run-at context-menu`, and an item will be added to the context menu to run your script. Scripts can also be run from the searchbar by typing `!run` and then searching for the name of your script.
+
+Once you've saved your script, check "Enable user scripts" under "Additional Settings" in Min's Preferences. (After you edit your script, you'll need to restart Min for your changes to take effect).
+
 ## Examples
 
 * Add vim-style keybindings: https://github.com/PalmerAL/min-vim-mode
@@ -24,4 +30,4 @@ Finally, you must check "Enable user scripts" under "Additional Settings" in Min
 * Display any website using a dark theme: https://github.com/PalmerAL/min-dark-mode-userscript
 * Show a tooltip when hovering over a link: https://github.com/PalmerAL/min-link-tooltip-userscript
 
-If you have an example of a script that you've found useful, please upload it to [GitHub Gist](https://gist.github.com/), and add it here!
+This article is editable as long as you have a GitHub account - if you have an example of a script that you've made, please upload it to [GitHub Gist](https://gist.github.com/), and add it here!
