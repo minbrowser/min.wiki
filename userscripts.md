@@ -4,7 +4,7 @@ To create a userscript, first find the folder where your browsing data is stored
 
 * `~/library/application support/min` on macOS
 * `\users\username\appdata\roaming\min` on Windows
-* `/home/username/.config/min` on Linux.
+* `/home/username/.config/Min` on Linux.
 
 Once you've opened that folder, create a new folder named `userscripts` within it, and create a new file (called whatever you'd like) for your script. At the top of your file, you'll need to add a header specifying when and where your script should run. The basic header template looks like this:
 
