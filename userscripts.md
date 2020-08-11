@@ -21,6 +21,8 @@ You can include as many `match` or `exclude` rules as you want, and your script 
 
 If you want to choose when to run your script instead, you can specify `@run-at context-menu`, and an item will be added to the context menu to run your script. Scripts can also be run from the searchbar by typing `!run` and then searching for the name of your script.
 
+Scripts must be saved as a `.js` file (for example, `my-script.js`). If you are on Windows, make sure to turn on [file name extensions](https://www.tenforums.com/tutorials/62842-hide-show-file-name-extensions-windows-10-a.html#option1) to see the full file name.
+
 Once you've saved your script, check "Enable user scripts" under "Additional Settings" in Min's Preferences. (After you edit your script, you'll need to restart Min for your changes to take effect).
 
 ## Examples
