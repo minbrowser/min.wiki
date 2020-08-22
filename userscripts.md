@@ -31,5 +31,6 @@ Once you've saved your script, check "Enable user scripts" under "Additional Set
 * Automatically refresh a webpage: https://github.com/h0ek/Min-WebBrowser-Autorefresh
 * Display any website using a dark theme: https://github.com/PalmerAL/min-dark-mode-userscript
 * Show a tooltip when hovering over a link: https://github.com/PalmerAL/min-link-tooltip-userscript
+* Block YouTube elements (like the Comments, Feed, etc.): https://github.com/Syndamia/min-youtube-element-blocker
 
 This article is editable as long as you have a GitHub account - if you have an example of a script that you've made, please upload it to [GitHub Gist](https://gist.github.com/), and add it here!
