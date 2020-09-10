@@ -33,5 +33,6 @@ Once you've saved your script, check "Enable user scripts" under "Additional Set
 * Show a tooltip when hovering over a link: https://github.com/PalmerAL/min-link-tooltip-userscript
 * Block YouTube elements (like the Comments, Feed, etc.): https://github.com/Syndamia/min-youtube-element-blocker
 * Get emojis with a right click: https://gist.github.com/manoger/fca7c36b0a87875a8377d37c3f4fe830
+* Pretty Print raw JSON response: https://gist.github.com/CoderPrans/4fef0ec7fec3935533d4ce567d9a5819
 
 This article is editable as long as you have a GitHub account - if you have an example of a script that you've made, please upload it to [GitHub Gist](https://gist.github.com/), and add it here!
