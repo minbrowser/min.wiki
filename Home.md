@@ -131,8 +131,9 @@ open in new tab (background) | `mod` click | middle click
 close tab | `mod` `w` | swipe up on tab heading
 new window | `mod` `n` | closes all other tabs
 restore previously closed tab | `mod` `⇧` `t`
-**Tasks** |
-new task| `mod` `⇧` `n` | 
+**Tasks** 
+new task | `mod` `n` 
+clear task  | `mod` `⇧` `n` | clear all tabs in current task                    
 open tasks overlay | `mod` `⇧` `e` | swipe down on tab heading
 select a tab from the overlay | `tab` |
 switch to n<sup>th</sup> task | `mod` `⇧` `alt` n
