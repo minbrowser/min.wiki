@@ -35,5 +35,6 @@ Once you've saved your script, check "Enable user scripts" under "Additional Set
 * Get emojis with a right click: https://gist.github.com/manoger/fca7c36b0a87875a8377d37c3f4fe830
 * Pretty Print raw JSON response: https://gist.github.com/CoderPrans/4fef0ec7fec3935533d4ce567d9a5819
 * Custom CSS and [Overlay Scrollbars](https://kingsora.github.io/OverlayScrollbars/#!overview)  scrollbars: https://github.com/ivancizik/min-css-scrollbar-userscript
+* Redirect websites to their privacy-supporting mirrors (YouTube/invidio, Twitter/nitter, etc): [min-browser-freestance](https://github.com/danrobi11/min-browser-freestance)
 
 This article is editable as long as you have a GitHub account - if you have an example of a script that you've made, please upload it to [GitHub Gist](https://gist.github.com/), and add it here!
