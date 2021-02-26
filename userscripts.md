@@ -37,5 +37,6 @@ Once you've saved your script, check "Enable user scripts" under "Additional Set
 * Custom CSS and [Overlay Scrollbars](https://kingsora.github.io/OverlayScrollbars/#!overview)  scrollbars: https://github.com/ivancizik/min-css-scrollbar-userscript
 * Redirect websites to their privacy-supporting mirrors (YouTube/invidio, Twitter/nitter, etc): [min-browser-freestance](https://github.com/danrobi11/min-browser-freestance)
 * Generate timestamped full page screenshot of a webpage: [min-browser-full-screenshot](https://github.com/bgwsr/min-browser-scripts/blob/master/full-screenshot.js)
+* Turn all web pages greyscale: https://gist.github.com/flber/a742a82ef0daba77c04b058bab1bb52f
 
 This article is editable as long as you have a GitHub account - if you have an example of a script that you've made, please upload it to [GitHub Gist](https://gist.github.com/), and add it here!
