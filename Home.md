@@ -50,6 +50,13 @@ Action | Description | Examples
 `!enableblocking` | Enable content blocking on this site |
 `!disableblocking` | Disable content blocking on this site |
 
+Regardless of which search engine you choose, you can also create your own bangs for any site you want. To do that, scroll down to the bottom of the Min preferences, and choose "Add custom bang". Then fill in the following fields:
+
+* "Phrase" is the name that you'll type in to run the bang.
+* "Description" is an optional longer name to help you remember what the bang does.
+* "Redirect URL" is the URL that will open when you run the bang.
+  * You can also include text entered after the bang in the URL by placing `%s` in the URL. For example, if you set the redirect URL to `https://example.com/?q=%s`, and then run `!example exampleText`, the URL will become `https://example.com/?q=exampleText`.
+
 ## Bookmarks
 
 To access your bookmarks, go to view > bookmarks on macOS or Linux, or click the menu button and choose "bookmarks" on Windows. Hovering over a bookmark will reveal a pencil icon, which you can click on to edit the bookmark.
