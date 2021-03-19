@@ -50,6 +50,8 @@ Action | Description | Examples
 `!enableblocking` | Enable content blocking on this site |
 `!disableblocking` | Disable content blocking on this site |
 
+#### Custom bangs
+
 Regardless of which search engine you choose, you can also create your own bangs for any site you want. To do that, scroll down to the bottom of the Min preferences, and choose "Add custom bang". Then fill in the following fields:
 
 * "Phrase" is the name that you'll type in to run the bang.
