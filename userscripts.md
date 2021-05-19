@@ -40,5 +40,6 @@ Once you've saved your script, check "Enable user scripts" under "Additional Set
 * Turn all web pages greyscale: https://gist.github.com/flber/a742a82ef0daba77c04b058bab1bb52f
 * Easily post to the [Pinboard](https://pinboard.in) bookmarking service: https://github.com/incanus/min-post-to-pinboard
 * Mail current tab URL & title in your desktop mail client: https://github.com/incanus/min-mail-current-page
+* A collection of userscripts: https://github.com/Sestowner/min-userscripts
 
 This article is editable as long as you have a GitHub account - if you have an example of a script that you've made, please upload it to [GitHub Gist](https://gist.github.com/), and add it here!
