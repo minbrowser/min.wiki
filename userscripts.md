@@ -3,7 +3,7 @@ User scripts allow you to modify webpages and add features to Min by creating sn
 To create a userscript, first find the folder where your browsing data is stored. Depending on your operating system, it will be located in one of the following locations:
 
 * `~/library/applicationsupport/min` on macOS
-* `C:\Users\username\AppData\Roaming\Min` on Windows
+* `%AppData%\Min` on Windows (which opens `C:\Users\username\AppData\Roaming`)
 * `/home/username/.config/Min` on Linux.
 
 Once you've opened that folder, create a new folder named `userscripts` within it, and create a new file (called whatever you'd like) for your script. At the top of your file, you'll need to add a header specifying when and where your script should run. The basic header template looks like this:
