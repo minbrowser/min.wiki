@@ -146,6 +146,8 @@ clear task  | `mod` `⇧` `n` | clear all tabs in current task
 open tasks overlay | `mod` `⇧` `e` | swipe down on tab heading
 select a tab from the overlay | `tab` |
 switch to n<sup>th</sup> task | `mod` `⇧` `alt` n
+view next task | `mod` `]`
+view previous task | `mod` `[`
 **Other** |
 bookmark | `mod` `d` 
 search in page | `mod` `f` 
