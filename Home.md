@@ -45,7 +45,6 @@ Action | Description | Examples
 `!importbookmarks` | Import bookmarks from HTML file |
 `!exportbookmarks` | Export bookmarks to HTML file |
 `!addbookmark` | Bookmark the current page (optionally with tags) | `!addbookmark tag1 tag2`
-`!readinglist` | View the contents of the reading list | 
 `!history` | View a list of the pages you have visited recently |
 `!enableblocking` | Enable content blocking on this site |
 `!disableblocking` | Disable content blocking on this site |
