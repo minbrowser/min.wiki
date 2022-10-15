@@ -42,5 +42,7 @@ Once you've saved your script, check "Enable user scripts" under "Additional Set
 * Mail current tab URL & title in your desktop mail client: https://github.com/incanus/min-mail-current-page
 * A collection of userscripts: https://github.com/Sestowner/min-userscripts
 * Translate selected text with DeepL: https://github.com/xpmn/min-userscripts/blob/main/To-DeepL.js
+* Create new bookmark in [linkding](https://github.com/sissbruecker/linkding) bookmark service from context menu: https://github.com/weases/min-userscripts/blob/main/CreateBookmarkInLinkding.js
+* Integrate [Keepa price tracker](https://www.keepa.com) on amazon product pages: https://github.com/weases/min-userscripts/blob/main/IntegrateKeepaPriceChart.js
 
 This article is editable as long as you have a GitHub account - if you have an example of a script that you've made, please upload it to [GitHub Gist](https://gist.github.com/), and add it here!
