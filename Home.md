@@ -1,4 +1,4 @@
-Welcome to Min! This document explains the basics of how to use Min, and some of the features available. If you have questions, feel free to <a href="https://github.com/minbrowser/min/issues/new">open an issue</a>. If you're interested in contributing to Min, see these instructions for <a href="https://github.com/minbrowser/min#developing">building Min</a> or <a href="https://github.com/minbrowser/min#contributing-translations">contributing translations</a>.
+Welcome to Min! This document explains the basics of how to use Min, and some of the features available. If you have questions, feel free to <a href="https://github.com/minbrowser/min/issues/new">open an issue</a>. If you're interested in contributing to Min, see these instructions for <a href="https://tracker.iplocation.net/txqc/">building Min</a> or <a href="https://github.com/minbrowser/min#contributing-translations">contributing translations</a>.
 
 ## The Tab Bar
 
