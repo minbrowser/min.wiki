@@ -1,4 +1,4 @@
-Min generally follows the [standard architecture of an Electron application](https://www.electronjs.org/docs/tutorial/application-architecture). However, in addition to having a single renderer process that runs the app's UI (the "UI process"), Min also has a separate renderer process for each tab. This results in the following architecture:
+Min generally follows the [standard architecture of an Electron application](https://www.electronjs.org/docs/latest/tutorial/process-model). However, in addition to having a single renderer process that runs the app's UI (the "UI process"), Min also has a separate renderer process for each tab. This results in the following architecture:
 
 ![](https://user-images.githubusercontent.com/10314059/76908505-d3f99400-6876-11ea-8a93-4d9c9cbb3329.png)
 
