@@ -137,7 +137,10 @@ view n<sup>th</sup> tab to left | `mod` `⇧` n | e.g. `mod` `⇧` `2`
 open in new tab (in focus) | `⇧` click
 open in new tab (background) | `mod` click | middle click
 close tab | `mod` `w` | swipe up on tab heading
-new window | `mod` `n` | closes all other tabs
+new task | `mod` `n`
+new window | `shift` `mod` `n`
+close all tabs in window | `alt` `mod` `shift` `n`
+close window | `shift` `mod` `w`
 restore previously closed tab | `mod` `⇧` `t`
 **Tasks** 
 new task | `mod` `n` 
