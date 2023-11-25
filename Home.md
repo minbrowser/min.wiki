@@ -154,3 +154,11 @@ view previous task | `mod` `[`
 bookmark | `mod` `d` 
 search in page | `mod` `f` 
 zoom in/out | `mod` scroll
+
+## Command Line Arguments
+Argument | Usage
+---|---
+`min <url>` | Open a URL or local HTML file
+`-s <search>` | Start a web search with the given term
+`-v`, `--version` | Display browser version
+`--development-mode` | Launch in development mode (enables developer options and saves data in an isolated `min-development` folder)
