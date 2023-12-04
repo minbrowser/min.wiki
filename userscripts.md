@@ -45,5 +45,6 @@ Once you've saved your script, check "Enable user scripts" under "Additional Set
 * Create new bookmark in [linkding](https://github.com/sissbruecker/linkding) bookmark service from context menu: https://github.com/weases/min-userscripts/blob/main/CreateBookmarkInLinkding.js
 * Integrate [Keepa price tracker](https://www.keepa.com) on amazon product pages: https://github.com/weases/min-userscripts/blob/main/IntegrateKeepaPriceChart.js
 * Another collection of userscripts, feel free to contribute too: https://github.com/mblithium/my-min-userscripts-collection
+* New Youtube adblock for Min-Browser: https://github.com/alisanoelia/yt-block
 
 This article is editable as long as you have a GitHub account - if you have an example of a script that you've made, please upload it to [GitHub Gist](https://gist.github.com/), and add it here!
