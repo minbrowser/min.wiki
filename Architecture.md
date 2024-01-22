@@ -1,14 +1,14 @@
-Min generally follows the [standard architecture of an Electron application](https://www.electronjs.org/docs/latest/tutorial/process-model). However, in addition to having a single renderer process that runs the app's UI (the "UI process"), Min also has a separate renderer process for each tab. This results in the following architecture:
+Min generally follows the [standard architecture of an Electron application](https://www.electronjs.org/docs/latest/tutorial/process-model). However, in addition to having a renderer process for each window that runs the app's UI (the "UI process"), Min also has a separate renderer process for each tab. This results in the following architecture:
 
-![](https://user-images.githubusercontent.com/10314059/76908505-d3f99400-6876-11ea-8a93-4d9c9cbb3329.png)
+![Min architecture diagram](https://github.com/minbrowser/min/assets/10314059/d7180a92-7502-47c4-8a5f-e1ec5c088811)
 
 * The **main process** is responsible for opening windows, creating the app menu, and handling communication between the other processes. It is also responsible for filtering network requests (if content blocking is enabled), and forwarding notifications for downloaded files and permission prompts to the UI process.
   * Code that runs in this process is mostly located in the `main` directory.
-* The **UI process** is the renderer process that displays the app UI - including the tab bar, task overlay, download manager, etc.
+* A **UI process** is a renderer process that displays the app UI for a window - including the tab bar, task overlay, download manager, etc.
   * Like the main process, the UI process has full node access. This means that it can launch subprocesses, read local files, etc, but it shouldn't be used to display untrusted content.
   * This process loads the 'index.html' file located at the root of the repository, which in turn loads runs most of the code in the `js/` directory.
-* The **places worker** is a separate thread that runs within the UI process. It handles tasks that could potentially take a long time (such as history search and indexing) to avoid slowing down the UI.
-* Each tab runs in it's own process. These processes are sandboxed, so they don't have access to the Node API.
+* The **places window** is a hidden window that launches from the main process. It opens a connection to the places database (containing history and bookmarks),and performs operations like search and getting bookmark tag suggestions. It communicates over IPC with each UI process.
+* Each tab runs in its own process inside a [BrowserView](https://www.electronjs.org/docs/latest/api/browser-view). These processes are sandboxed, so they don't have access to the Node API.
   * Each time a new page is loaded in one of these processes, a **preload script** is also loaded. This script also runs within the sandbox, but it has access to Electron's `ipc` module, allowing it to send data back to the main process. Examples of what the preload script does include:
     * Extracting the text content of the page to use for full-text search
     * Analyzing the page content to determine if it can be opened in reader mode
@@ -17,9 +17,9 @@ Min generally follows the [standard architecture of an Electron application](htt
 
 In many cases, the tab and UI processes need to send data to each other - for example, typing a new URL in the searchbar (of the UI process) should load that page in the tab process, and when the page loads, it should send its title to the UI process to be displayed. However, the UI process and tabs don't communicate directly with each other - instead, they send messages to the main process, which then forwards them to their destination.
 
-The main process, places worker, and preload script are all made up of a series of scripts that are concatenated together, so you can reference the contents of any script from any other. The UI process previously used this approach as well, but is gradually being refactored into modules that can be imported. This means that in some cases, you can reference a function that you wish to use directly, but in other cases, it will need to be imported.
+The main process and preload script are all made up of a series of scripts that are concatenated together, so you can reference the contents of any script from any other. The UI process previously used this approach as well, but is gradually being refactored into modules that can be imported. This means that in some cases, you can reference a function that you wish to use directly, but in other cases, it will need to be imported.
 
-### Useful modules
+## Useful modules
 
 ### Localization system (Main, UI, content)
 
@@ -52,3 +52,10 @@ In-content pages (such as the settings page itself) use a different implementati
 ### BrowserUI (UI)
 
 * Handles common UI actions, such as creating or closing tabs, and calls the appropriate functions in `webviews`, `tabBar`, and `tabState`.
+
+## Multi-window architecture
+
+* Each window runs in its own isolated process.
+* A task can be assigned to a single window at a time, through its `selectedInWindow` property.
+* Open tabs are a set of `BrowserView` instances held in the main process. This means that when a tab is transferred between windows, the tab state moves automatically (ie the page doesn't reload).
+* When a tab or task's data object is modified in one window, `windowSync.js` copies those changes to all other open windows. This means that the global `tasks` object is the same no matter which window you access it from, but there may be a small delay in replicating changes to it.
