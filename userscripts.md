@@ -1,12 +1,12 @@
 User scripts allow you to modify webpages and add features to Min by creating snippets of JavaScript that will run after a page loads or that can be run on command.
 
-To create a userscript, first find the folder where your browsing data is stored. Depending on your operating system, it will be located in one of the following locations:
+To create a userscript, go to Min's Preferences, check "Enable User Scripts", then click "Show script directory". Depending on your operating system, this will open one of the following folders:
 
-* `~/Library/Application Support/Min` on macOS
-* `%AppData%\Min` on Windows (which opens `C:\Users\username\AppData\Roaming`)
-* `/home/username/.config/Min` on Linux.
+* `~/Library/Application Support/Min/userscripts` on macOS
+* `%AppData%\Min\Userscripts` on Windows (which opens `C:\Users\username\AppData\Roaming`)
+* `/home/username/.config/Min/userscripts` on Linux.
 
-Once you've opened that folder, create a new folder named `userscripts` within it, and create a new file (called whatever you'd like) for your script. At the top of your file, you'll need to add a header specifying when and where your script should run. The basic header template looks like this:
+Next, create a new file inside this folder for your script, called whatever you'd like. At the top of your file, you'll need to add a header specifying when and where your script should run. The basic header template looks like this:
 
 ```
 // ==UserScript==
@@ -23,7 +23,7 @@ If you want to choose when to run your script instead, you can specify `@run-at 
 
 Scripts must be saved as a `.js` file (for example, `my-script.js`). If you are on Windows, make sure to turn on [file name extensions](https://www.tenforums.com/tutorials/62842-hide-show-file-name-extensions-windows-10-a.html#option1) to see the full file name.
 
-Once you've saved your script, check "Enable user scripts" under "Additional Settings" in Min's Preferences. (After you edit your script, you'll need to restart Min for your changes to take effect).
+Once you've saved your script, the updated script will run the next time you reload a tab or navigate to a new page.
 
 ## Examples
 
