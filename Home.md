@@ -152,6 +152,7 @@ view next task | `mod` `]`
 view previous task | `mod` `[`
 **Other** |
 bookmark | `mod` `d` 
+history | `mod` `h`
 search in page | `mod` `f` 
 zoom in/out | `mod` scroll
 
