@@ -46,5 +46,6 @@ Once you've saved your script, the updated script will run the next time you rel
 * Integrate [Keepa price tracker](https://www.keepa.com) on amazon product pages: https://github.com/weases/min-userscripts/blob/main/IntegrateKeepaPriceChart.js
 * Another collection of userscripts, feel free to contribute too: https://github.com/mblithium/my-min-userscripts-collection
 * New Youtube adblock for Min-Browser: https://github.com/alisanoelia/yt-block
+* Use native video controls for YouTube Shorts and Instagram Reels: https://github.com/PalmerAL/min-video-controls-userscript
 
 This article is editable as long as you have a GitHub account - if you have an example of a script that you've made, please upload it to [GitHub Gist](https://gist.github.com/), and add it here!
