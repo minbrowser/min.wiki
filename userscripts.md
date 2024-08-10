@@ -45,7 +45,6 @@ Once you've saved your script, the updated script will run the next time you rel
 * Create new bookmark in [linkding](https://github.com/sissbruecker/linkding) bookmark service from context menu: https://github.com/weases/min-userscripts/blob/main/CreateBookmarkInLinkding.js
 * Integrate [Keepa price tracker](https://www.keepa.com) on amazon product pages: https://github.com/weases/min-userscripts/blob/main/IntegrateKeepaPriceChart.js
 * Another collection of userscripts, feel free to contribute too: https://github.com/mblithium/my-min-userscripts-collection
-* New Youtube adblock for Min-Browser: https://github.com/alisanoelia/yt-block
 * Use native video controls for YouTube Shorts and Instagram Reels: https://github.com/PalmerAL/min-video-controls-userscript
 * Visual Speaker by Yuriy Ku for gutenberg.org books: https://github.com/riyku/userscripts
 
