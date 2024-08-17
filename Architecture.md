@@ -34,14 +34,17 @@ The tab and task objects, defined in `tab.js` and `task.js`, store all informati
 
 ### Localization system (Main, UI, content)
 
-* The strings for each language are located in the `localization/languages/` directory. If you add a new string, you'll need to add it to each language file (find and replace is useful for this).
-* Running `npm run buildLocalization` generates a `dist/localization.build.js` file that can be loaded in any page.
-* Once this file is loaded, you can call `l(stringName)` anywhere to get a localized string in the user's current language.
-* There are also some special attributes you can use to automatically load strings inside HTML files (however, these will only evaluated once when the document is loaded);
-    * `data-string` sets the element's text content
-    * `data-label` sets the element's `title` attribute
-    * `data-value` sets the element's `value` attribute
-
+* The strings for each language are located in the `localization/languages/` directory. If you add a new string, you'll need to add it to each language file (find and replace is useful for this). For languages where you don't know the translation, you can set the value to `null`.
+* Running `npm run buildLocalization` generates a `dist/localization.build.js` script that can be loaded in any page.
+  * If you're creating a new page, you'll need to load this script.
+* Once this script is loaded, you can call `l(stringName)` anywhere to get a localized string in the user's current language.
+* There are also some special attributes you can set on any HTML element to automatically insert strings inside HTML files (however, these will only evaluated once when the document is loaded);
+    * `data-string="stringName"` sets the element's text content
+    * `data-label="stringName"` sets the element's `title` attribute
+    * `data-value="stringName"` sets the element's `value` attribute
+* Sometimes it's necessary to include HTML inside a translated string. To create a string with HTML, set the value to `{unsafeHTML: <value>}`. Then use one of the following methods to insert the string:
+    * From a script: `l(stringName).unsafeHTML`
+    * From HTML: add the `data-allowHTML` attribute to the element, then use one of the attributes above.
 
 ### Settings (Main, UI, Content)
 
