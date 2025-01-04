@@ -48,6 +48,6 @@ Once you've saved your script, the updated script will run the next time you rel
 * Use native video controls for YouTube Shorts and Instagram Reels: https://github.com/PalmerAL/min-video-controls-userscript
 * Visual Speaker by Yuriy Ku for gutenberg.org books: https://github.com/riyku/userscripts
 * Bass boosted (ctrl+b slide bass): https://gist.github.com/alisanoelia/8e14f5e4cb79241d0bf99aeba1708a1e
-* LIMITAR CPU: https://github.com/COWANBAS/Limitar-Cpu
+* Low Cpu: https://github.com/COWANBAS/Limitar-Cpu
 
 This article is editable as long as you have a GitHub account - if you have an example of a script that you've made, please upload it to [GitHub Gist](https://gist.github.com/), and add it here!
