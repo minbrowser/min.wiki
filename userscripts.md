@@ -50,6 +50,7 @@ Once you've saved your script, the updated script will run the next time you rel
 * Bass boosted (ctrl+b slide bass): https://gist.github.com/alisanoelia/8e14f5e4cb79241d0bf99aeba1708a1e
 * Low Cpu: https://github.com/COWANBAS/Limitar-Cpu
 * Clean Browser Cache: https://github.com/COWANBAS/Clean_Cache
+* Full screen min ever: https://github.com/COWANBAS/Tela_Cheia
 
 
 This article is editable as long as you have a GitHub account - if you have an example of a script that you've made, please upload it to [GitHub Gist](https://gist.github.com/), and add it here!
