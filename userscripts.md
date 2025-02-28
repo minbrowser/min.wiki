@@ -52,6 +52,7 @@ Once you've saved your script, the updated script will run the next time you rel
 * Clean Browser Cache: https://github.com/COWANBAS/Clean_Cache
 * Full screen min ever: https://github.com/COWANBAS/Tela_Cheia
 * My settings in min browser for more privacy, performance and block youtube ads for one clean navigation: https://github.com/COWANBAS/My_Min_Settings [I hope you like it :)]
+* Apply your CSS styles to the current page (and domain): https://gist.github.com/alsanan/78e804bef2fbcdc67f05bfcb86105333
 
 
 This article is editable as long as you have a GitHub account - if you have an example of a script that you've made, please upload it to [GitHub Gist](https://gist.github.com/), and add it here!
