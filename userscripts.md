@@ -53,6 +53,9 @@ Once you've saved your script, the updated script will run the next time you rel
 * Full screen min ever: https://github.com/COWANBAS/Tela_Cheia
 * My settings in min browser for more privacy, performance and block youtube ads for one clean navigation: https://github.com/COWANBAS/My_Min_Settings [I hope you like it :)]
 * Apply your CSS styles to the current page (and domain): https://gist.github.com/alsanan/78e804bef2fbcdc67f05bfcb86105333
-
+* Delete current selection (context menu): https://gist.github.com/alsanan/a26384c20f2d3f822e1fe32624419e42
+* Press ctrl+Del to delete current selection on every page: https://gist.github.com/alsanan/6b25b9e547d3ce7b08755986d306767b
+* Select element with cursor then click to delete (context menu): https://gist.github.com/alsanan/fad97b92912108ba00f6837a6a0376b8
+* Show current page through instapaper to improve readability (context-menu): https://gist.github.com/alsanan/1212d5478b7b9f09cae6bb92536ef66e
 
 This article is editable as long as you have a GitHub account - if you have an example of a script that you've made, please upload it to [GitHub Gist](https://gist.github.com/), and add it here!
