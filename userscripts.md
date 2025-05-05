@@ -57,5 +57,6 @@ Once you've saved your script, the updated script will run the next time you rel
 * Press ctrl+Del to delete current selection on every page: https://gist.github.com/alsanan/6b25b9e547d3ce7b08755986d306767b
 * Select element with cursor then click to delete (context menu): https://gist.github.com/alsanan/fad97b92912108ba00f6837a6a0376b8
 * Show current page through instapaper to improve readability (context-menu): https://gist.github.com/alsanan/1212d5478b7b9f09cae6bb92536ef66e
+* HTTP unsafe URL warning with optional HTTPS redirect: https://gist.github.com/alsanan/2bb70ef62a9958cb182ce670eea7d7f2
 
 This article is editable as long as you have a GitHub account - if you have an example of a script that you've made, please upload it to [GitHub Gist](https://gist.github.com/), and add it here!
