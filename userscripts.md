@@ -43,6 +43,7 @@ Once you've saved your script, the updated script will run the next time you rel
 * Mail current tab URL & title in your desktop mail client: https://github.com/incanus/min-mail-current-page
 * A collection of userscripts: https://github.com/Sestowner/min-userscripts
 * Translate selected text with DeepL: https://github.com/xpmn/min-userscripts/blob/main/To-DeepL.js
+* Translate selected text with LibreTranslate: https://github.com/clayzenx/min-browser-selected-text-translator
 * Create new bookmark in [linkding](https://github.com/sissbruecker/linkding) bookmark service from context menu: https://github.com/weases/min-userscripts/blob/main/CreateBookmarkInLinkding.js
 * Integrate [Keepa price tracker](https://www.keepa.com) on amazon product pages: https://github.com/weases/min-userscripts/blob/main/IntegrateKeepaPriceChart.js
 * Another collection of userscripts, feel free to contribute too: https://github.com/mblithium/my-min-userscripts-collection
