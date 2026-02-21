@@ -50,10 +50,6 @@ Once you've saved your script, the updated script will run the next time you rel
 * Use native video controls for YouTube Shorts and Instagram Reels: https://github.com/PalmerAL/min-video-controls-userscript
 * Visual Speaker by Yuriy Ku for gutenberg.org books: https://github.com/riyku/userscripts
 * Bass boosted (ctrl+b slide bass): https://gist.github.com/alisanoelia/8e14f5e4cb79241d0bf99aeba1708a1e
-* Low Cpu: https://github.com/COWANBAS/Limitar-Cpu
-* Clean Browser Cache: https://github.com/COWANBAS/Clean_Cache
-* Full screen min ever: https://github.com/COWANBAS/Tela_Cheia
-* My settings in min browser for more privacy, performance and block youtube ads for one clean navigation: https://github.com/COWANBAS/My_Min_Settings [I hope you like it :)]
 * Apply your CSS styles to the current page (and domain): https://gist.github.com/alsanan/78e804bef2fbcdc67f05bfcb86105333
 * Delete current selection (context menu): https://gist.github.com/alsanan/a26384c20f2d3f822e1fe32624419e42
 * Press ctrl+Del to delete current selection on every page: https://gist.github.com/alsanan/6b25b9e547d3ce7b08755986d306767b
