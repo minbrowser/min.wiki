@@ -31,6 +31,7 @@ Once you've saved your script, the updated script will run the next time you rel
 * Automatically refresh a webpage: https://github.com/h0ek/Min-WebBrowser-Autorefresh
 * Display any website using a dark theme: https://github.com/PalmerAL/min-dark-mode-userscript
 * Display all websites with hue-preserving dark theme: https://gist.github.com/clort81/2d6ffd10ceff428ce080b5f3e89b423e
+* Use DarkReader to provide Min with a more intelligent dark mode: https://gist.github.com/Marineseeker/cf2fc0d93e5dc079d925254ab3c6002c
 * Show a tooltip when hovering over a link: https://github.com/PalmerAL/min-link-tooltip-userscript
 * Block YouTube elements (like the Comments, Feed, etc.): https://github.com/Syndamia/min-youtube-element-blocker
 * Get emojis with a right click: https://gist.github.com/manoger/fca7c36b0a87875a8377d37c3f4fe830
